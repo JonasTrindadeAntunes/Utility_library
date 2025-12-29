@@ -1,7 +1,3 @@
----
-sidebar_position: 1
----
-
 # Frontend Utilities Library Development
 
 ## Introduction
