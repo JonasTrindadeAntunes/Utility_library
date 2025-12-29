@@ -1,0 +1,22 @@
+{
+  "name": "faker_generate_data",
+  "version": "1.0.0",
+  "description": "npm init -y\r npm install @faker-js/faker\r npm install --save-dev typescript ts-node @types/node\r npx tsc --init",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@faker-js/faker": "^9.7.0",
+    "faker_generate_data": "file:",
+    "randexp": "^0.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}

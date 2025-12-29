@@ -1,0 +1,175 @@
+/* General container styles */
+.function-container {
+  display: flex;
+  flex-direction: row; /* Stack sections vertically */
+  width: 100vw; /* Full width of the viewport */
+  height: 100vh; /* Full height of the viewport */
+  background-color: #000;
+  color: #fff;
+  box-sizing: border-box;
+  gap: 20px; /* Add spacing between sections */
+}
+
+/* Input section styles */
+.input-section {
+  flex: 1; /* Take up 1/3 of the height */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  background-color: #111;
+  position: relative; /* For positioning the Go Back button */
+}
+
+.go-back-button {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  background-color: #ff5722; /* Bright orange for visibility */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.go-back-button:hover {
+  background-color: #e64a19; /* Darker orange on hover */
+}
+
+.function-textarea {
+  width: 100%;
+  height: 66%; /* Occupy 2/3 of the input section */
+  padding: 10px;
+  margin-top: 30px;
+  font-size: 1rem;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  background-color: #333;
+  color: #fff;
+  resize: none;
+}
+
+.function-file-input {
+  padding: 5px;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #333;
+  border: 1px solid #fff;
+  border-radius: 5px;
+}
+
+.checkbox-container {
+  font-size: 1rem;
+  color: #fff;
+  display: flex;
+  justify-content: center; /* Center the checkbox */
+  align-items: center;
+  gap: 10px;
+}
+
+.function-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.function-button:hover {
+  background-color: #0056b3;
+}
+
+.statistics-box {
+  font-size: 1rem;
+  color: #fff;
+  background-color: #222;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #fff;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.statistics-box h3 {
+  margin: 0 0 10px 0;
+  color: #ff5722; /* Bright orange for visibility */
+}
+
+/* Shared styles for array sections */
+.array-section {
+  flex: 1; /* Take up 1/3 of the height */
+  padding: 20px;
+  margin: 10px 0; /* Add spacing above and below the box */
+  background-color: #222;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  border: 1px solid #fff;
+  border-radius: 5px;
+}
+
+.array-section h3 {
+  text-align: center; /* Center the title */
+  font-size: 1.2rem;
+  color: #ff5722;
+}
+
+/* Original array section styles */
+.original-array-section {
+  background-color: #222;
+}
+
+/* Result section styles */
+.result-section {
+  margin-right: 10px;
+  background-color: #333;
+}
+
+.result-section h1 {
+  text-align: right;
+  font-size: 0rem;
+}
+
+.result-section h3 {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #ff5722;
+}
+.copy-button {
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.copy-button:hover {
+  background-color: #e64a19;
+}
+
+/* Highlighted elements */
+.highlighted {
+  background-color: #ff5722;
+  color: #fff;
+  margin: 2px 0;
+}
+
+.rename-keys-container {
+  margin-top: 20px;
+}
+
+.key-item {
+  display: flex;
+}
+
+.key-label {
+  flex: 1;
+}

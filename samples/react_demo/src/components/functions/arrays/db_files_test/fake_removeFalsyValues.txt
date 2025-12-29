@@ -1,0 +1,13 @@
+[
+  0,
+  "",
+  null,
+  false,
+  true,
+  { "key": "value" },
+  [1, 2, 3],
+  { "nested": { "key": "value" } },
+  [],
+  {},
+  42
+]

@@ -1,0 +1,40 @@
+{
+	"name": "@jonasantunes/utility_lib_miew",
+	"version": "1.0.6",
+	"type": "module",
+	"files": [
+		"dist",
+		"README.md"
+	],
+	"main": "./dist/index.js",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"scripts": {
+		"dev": "vite",
+		"build": "tsc && vite build",
+		"preview": "vite preview",
+		"test": "vitest",
+		"test:ui": "vitest --ui",
+		"format": "prettier --write .",
+		"lint": "eslint .",
+		"lintfix": "eslint . --fix"
+	},
+	"devDependencies": {
+		"@typescript-eslint/eslint-plugin": "^8.27.0",
+		"@typescript-eslint/parser": "^8.27.0",
+		"@vitest/ui": "^3.0.9",
+		"eslint": "^9.22.0",
+		"eslint-config-prettier": "10.1.1",
+		"eslint-plugin-prettier": "5.2.3",
+		"prettier": "^3.5.3",
+		"rollup-plugin-visualizer": "^5.14.0",
+		"terser": "^5.39.2",
+		"typescript": "~5.7.2",
+		"vite": "^6.2.0",
+		"vite-plugin-dts": "^4.5.3",
+		"vitest": "^3.0.9"
+	},
+	"dependencies": {
+		"@jonasantunes/utility_lib_miew": "file:"
+	}
+}

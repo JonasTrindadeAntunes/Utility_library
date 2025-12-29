@@ -1,0 +1,18 @@
+{
+    "name": "Jacquelyn Mueller-Parisian",
+    "address": "412 Dahlia River, Tinley Park, Alabama",
+    "email": "Garth_Leannon@yahoo.com",
+    "phone_number": "(398) 343-5552 x2736",
+    "job": "Principal Infrastructure Strategist",
+    "company": "Torphy - Crona",
+    "dob": "1974-07-31",
+    "ssn": "656-84-9703",
+    "username": "Edgar86",
+    "password": "U0aFfaMqKsY_",
+    "credit_card": {
+      "number": "3463-277006-74088",
+      "expiry": "2026-01",
+      "provider": "jcb",
+      "security_code": "353"
+    }
+}

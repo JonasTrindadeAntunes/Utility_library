@@ -1,0 +1,125 @@
+async function callAPI(arg1, arg2, arg3) {
+  if (Math.random() < 0.85) throw new Error("Random API failure");
+  return {
+    data: [`arg1: ${arg1}`, `arg2: ${arg2}`, `arg3.id: ${arg3.id}`],
+  };
+}
+
+Function Name: callAPI
+Arguments: ["Testing retry", 100, { "id": "user-xyz" }]
+Max Retries: 20
+
+------------------------------------------------------------------------------
+
+async function mockNetworkCall(id) {
+  await new Promise((r) => setTimeout(r, 100)); 
+
+  if (Math.random() < 0.7) throw new Error(`Timeout or server error for id ${id}`);
+
+  return { id, status: "ok" };
+}
+
+Function Name: mockNetworkCall
+Arguments: [42]
+Max Retries: 7
+
+------------------------------------------------------------------------------
+
+async function simulateUserFetch(userId, includeDetails = false) {
+  // Simulate network delay
+  await new Promise(resolve => setTimeout(resolve, Math.random() * 300));
+
+  // Simulate a 40% failure rate
+  if (Math.random() < 0.4) {
+    throw new Error("Random network error");
+  }
+
+  // Generate fake user data 
+  const user = {
+    id: userId,
+    name: "User_" + Math.floor(Math.random() * 1000),
+    email: `user${Math.floor(Math.random() * 1000)}@example.com`
+  };
+
+  let details;
+  if (includeDetails) {
+    // Simulate another chance of failure just for details
+    if (Math.random() < 0.2) {
+      throw new Error("Failed to load user details");
+    }
+
+    details = {
+      job: ["Engineer", "Designer", "Manager", "Writer"][Math.floor(Math.random() * 4)],
+      bio: "This is a sample biography. It has random content " + Math.floor(Math.random() * 10000)
+    };
+  }
+
+  return { user, details };
+}
+
+Function Name: simulateUserFetch
+Arguments: ["user-abc", true]
+Max Retries: 5
+
+------------------------------------------------------------------------------
+
+async function processUserTransaction(userId, amount, options = {}) {
+  const delay = (ms) => new Promise(res => setTimeout(res, ms));
+
+  const randomFail = (rate) => Math.random() < rate;
+
+  const generateTransactionId = () =>
+    'txn_' + Math.random().toString(36).substring(2, 10);
+
+  const getUserData = async () => {
+    await delay(100 + Math.random() * 400);
+    if (randomFail(0.3)) throw new Error("Failed to fetch user data");
+    return {
+      id: userId,
+      name: "User_" + Math.floor(Math.random() * 1000),
+      email: `user${Math.floor(Math.random() * 1000)}@mail.com`,
+    };
+  };
+
+  const validateFunds = async () => {
+    await delay(50 + Math.random() * 200);
+    if (randomFail(0.2)) throw new Error("Funds check failed");
+    return amount > 0 && amount <= 1000;
+  };
+
+  const executeTransaction = async () => {
+    await delay(200 + Math.random() * 300);
+    if (randomFail(0.4)) throw new Error("Transaction failed");
+    return {
+      transactionId: generateTransactionId(),
+      status: "success",
+      amount,
+      timestamp: new Date().toISOString(),
+    };
+  };
+
+  const timeout = options.timeout || 3000;
+  const controller = new AbortController();
+
+  const timeoutPromise = new Promise((_, reject) =>
+    setTimeout(() => {
+      controller.abort();
+      reject(new Error("⏱️ Operation timed out"));
+    }, timeout)
+  );
+
+  const run = async () => {
+    const user = await getUserData();
+    const hasFunds = await validateFunds();
+    if (!hasFunds) throw new Error("Insufficient funds");
+
+    const tx = await executeTransaction();
+    return { user, transaction: tx };
+  };
+
+  return Promise.race([run(), timeoutPromise]);
+}
+
+Function Name: processUserTransaction
+Arguments: ["user-xyz", 250, { "timeout": 5000 }]
+Max Retries: 5

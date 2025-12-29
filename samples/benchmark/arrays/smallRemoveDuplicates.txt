@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Gabriel Kovacek",
+    "address": "2436 Herman Lodge, New Christa, Utah",
+    "email": "Kole_Lindgren@hotmail.com",
+    "phone_number": "987.412.9455 x64982",
+    "job": "National Marketing Representative",
+    "company": "Murray LLC",
+    "dob": "1949-07-12",
+    "ssn": "963-62-4583",
+    "username": "Tyree.Abernathy41",
+    "password": "_bJASwM2PlCY",
+    "credit_card": {
+      "number": "5368-7824-5429-1004",
+      "expiry": "2026-01",
+      "provider": "american_express",
+      "security_code": "432"
+    }
+  },
+  {
+    "name": "Gabriel Kovacek",
+    "address": "2436 Herman Lodge, New Christa, Utah",
+    "email": "Kole_Lindgren@hotmail.com",
+    "phone_number": "987.412.9455 x64982",
+    "job": "National Marketing Representative",
+    "company": "Murray LLC",
+    "dob": "1949-07-12",
+    "ssn": "963-62-4583",
+    "username": "Tyree.Abernathy41",
+    "password": "_bJASwM2PlCY",
+    "credit_card": {
+      "number": "5368-7824-5429-1004",
+      "expiry": "2026-01",
+      "provider": "american_express",
+      "security_code": "432"
+    }
+  },
+  {
+    "name": "Gabriel Kovacek",
+    "address": "2436 Herman Lodge, New Christa, Utah",
+    "email": "Kole_Lindgren@hotmail.com",
+    "phone_number": "987.412.9455 x64982",
+    "job": "National Marketing Representative",
+    "company": "Murray LLC",
+    "dob": "1949-07-12",
+    "ssn": "963-62-4583",
+    "username": "Tyree.Abernathy41",
+    "password": "_bJASwM2PlCY",
+    "credit_card": {
+      "number": "5368-7824-5429-1004",
+      "expiry": "2026-01",
+      "provider": "american_express",
+      "security_code": "432"
+    }
+  },
+  {
+    "name": "Dr. Kay Treutel",
+    "address": "543 Union Street, Rowenacester, Maryland",
+    "email": "Prudence21@yahoo.com",
+    "phone_number": "(645) 792-8685 x371",
+    "job": "National Security Agent",
+    "company": "Langosh, Howe and Bosco",
+    "dob": "2005-05-10",
+    "ssn": "983-58-4688",
+    "username": "Destini_Wyman-Gleason9",
+    "password": "ub7qJ1bikOnb",
+    "credit_card": {
+      "number": "5120-0112-1515-1680",
+      "expiry": "2025-07",
+      "provider": "american_express",
+      "security_code": "640"
+    }
+  },
+  {
+    "name": "Guadalupe Towne",
+    "address": "3108 Queen's Road, Batzton, Missouri",
+    "email": "Tara_Cassin@yahoo.com",
+    "phone_number": "714.722.5015 x888",
+    "job": "Customer Solutions Officer",
+    "company": "Lakin, McGlynn and Ratke",
+    "dob": "1960-08-16",
+    "ssn": "217-08-4070",
+    "username": "Raoul_Leannon32",
+    "password": "wER4p_wAH5LH",
+    "credit_card": {
+      "number": "4742155877775",
+      "expiry": "2025-08",
+      "provider": "discover",
+      "security_code": "636"
+    }
+  }
+]

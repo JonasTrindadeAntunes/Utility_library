@@ -1,0 +1,8 @@
+# Ignore all files except TypeScript
+!*.ts
+*.js
+*.json
+*.md
+node_modules
+dist
+build

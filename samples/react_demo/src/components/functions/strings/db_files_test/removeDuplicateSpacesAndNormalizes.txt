@@ -1,0 +1,336 @@
+# Example 1: Text with Duplicate Spaces
+This  is   a    test    string.
+Normalize   this   text   properly.
+Remove     extra      spaces.
+
+# Example 2: Text with Mixed Normalization Forms
+Café
+Café
+Résumé
+Resumé
+
+# Example 3: Text with Special Characters
+Hello   World!   How's   it   going?
+Normalize   this:   é,   è,   ê,   ë.
+
+# Example 4: Text with Tabs and Newlines
+Line 1:   This  is  a  test.
+Line 2:   Normalize   this   text.
+Line 3:   Remove     extra      spaces.
+
+# Example 5: Text with Unicode Characters
+𝒜 𝒞𝒜𝒟𝒜𝒟𝒜𝒟𝒜𝒟𝒜𝒟
+𝓣𝓮𝓼𝓽 𝓽𝓮𝔁𝓽 𝔀𝓲𝓽𝓱 𝓾𝓷𝓲𝓬𝓸𝓭𝓮.
+
+# Example 6: Text with Mixed Case
+THIS   IS   A   TEST.
+this   is   a   test.
+This   Is   A   Test.
+
+# Example 7: Text with Numbers
+123   456   789
+Normalize   123   456   789.
+
+# Example 8: Text with Punctuation
+Hello,   world!   How's   it   going?
+Normalize:   commas,   periods,   and   more.
+
+# Example 9: Text with Emojis
+Hello   😊   World!   🌍
+Normalize   this:   👍,   👎,   🎉.
+
+# Example 10: Text with Quotes
+"This   is   a   test."
+'Normalize   this   text.'
+"Remove     extra      spaces."
+
+# Example 11: Text with Parentheses
+(This   is   a   test.)
+[Normalize   this   text.]
+{Remove     extra      spaces.}
+
+# Example 12: Text with Mixed Symbols
+@Hello   #World!   $Normalize   %this   ^text.
+&Remove   *extra   (spaces).
+
+# Example 13: Text with Long Sentences
+This   is   a   very   long   sentence   with   many   spaces   that   need   to   be   normalized.
+
+# Example 14: Text with Short Words
+A   B   C   D   E   F   G   H   I   J   K   L   M   N   O   P   Q   R   S   T   U   V   W   X   Y   Z.
+
+# Example 15: Text with Repeated Words
+Test   Test   Test   Test   Test   Test   Test   Test   Test   Test.
+
+# Example 16: Text with Mixed Languages
+Hello   Bonjour   Hola   こんにちは   안녕하세요   你好.
+
+# Example 17: Text with URLs
+https://www.example.com   http://test.com   www.normalize.com.
+
+# Example 18: Text with File Paths
+C:\Users\Example\Documents\   /home/user/example/   ./normalize/.
+
+# Example 19: Text with Dates
+2023-01-01   01/01/2023   January   1,   2023.
+
+# Example 20: Text with Times
+12:00   PM   12:00   AM   23:59.
+
+# Example 21: Text with Mixed Numbers
+1   2   3   4   5   6   7   8   9   10.
+
+# Example 22: Text with Mixed Symbols
+!   @   #   $   %   ^   &   *   (   ).
+
+# Example 23: Text with Mixed Case and Numbers
+This   is   a   Test   123.
+
+# Example 24: Text with Tabs
+This	is	a	test.
+
+# Example 25: Text with Newlines
+This
+is
+a
+test.
+
+# Example 26: Text with Mixed Whitespace
+This   is	a	test.
+
+# Example 27: Text with Long Words
+Supercalifragilisticexpialidocious   Pneumonoultramicroscopicsilicovolcanoconiosis.
+
+# Example 28: Text with Short Words
+A   B   C   D   E.
+
+# Example 29: Text with Repeated Characters
+AAAA   BBBB   CCCC   DDDD.
+
+# Example 30: Text with Mixed Characters
+123ABC   456DEF   789GHI.
+
+# Example 31: Text with Mixed Symbols
+!@#$%^&*()_+.
+
+# Example 32: Text with Mixed Case
+This   Is   A   Test.
+
+# Example 33: Text with Mixed Languages
+Hello   Bonjour   Hola.
+
+# Example 34: Text with Mixed Numbers
+123   456   789.
+
+# Example 35: Text with Mixed Symbols
+!   @   #   $.
+
+# Example 36: Text with Mixed Case and Numbers
+This   is   a   Test   123.
+
+# Example 37: Text with Tabs
+This	is	a	test.
+
+# Example 38: Text with Newlines
+This
+is
+a
+test.
+
+# Example 39: Text with Mixed Whitespace
+This   is	a	test.
+
+# Example 40: Text with Long Words
+Supercalifragilisticexpialidocious   Pneumonoultramicroscopicsilicovolcanoconiosis.
+
+# Example 41: Text with Short Words
+A   B   C   D   E.
+
+# Example 42: Text with Repeated Characters
+AAAA   BBBB   CCCC   DDDD.
+
+# Example 43: Text with Mixed Characters
+123ABC   456DEF   789GHI.
+
+# Example 44: Text with Mixed Symbols
+!@#$%^&*()_+.
+
+# Example 45: Text with Mixed Case
+This   Is   A   Test.
+
+# Example 46: Text with Mixed Languages
+Hello   Bonjour   Hola.
+
+# Example 47: Text with Mixed Numbers
+123   456   789.
+
+# Example 48: Text with Mixed Symbols
+!   @   #   $.
+
+# Example 49: Text with Mixed Case and Numbers
+This   is   a   Test   123.
+
+# Example 50: Text with Tabs
+This	is	a	test.
+
+# Example 51: Text with Newlines
+This
+is
+a
+test.
+
+# Example 52: Text with Mixed Whitespace
+This   is	a	test.
+
+# Example 53: Text with Long Words
+Supercalifragilisticexpialidocious   Pneumonoultramicroscopicsilicovolcanoconiosis.
+
+# Example 54: Text with Short Words
+A   B   C   D   E.
+
+# Example 55: Text with Repeated Characters
+AAAA   BBBB   CCCC   DDDD.
+
+# Example 56: Text with Mixed Characters
+123ABC   456DEF   789GHI.
+
+# Example 57: Text with Mixed Symbols
+!@#$%^&*()_+.
+
+# Example 58: Text with Mixed Case
+This   Is   A   Test.
+
+# Example 59: Text with Mixed Languages
+Hello   Bonjour   Hola.
+
+# Example 60: Text with Mixed Numbers
+123   456   789.
+
+# Example 61: Text with Mixed Symbols
+!   @   #   $.
+
+# Example 62: Text with Mixed Case and Numbers
+This   is   a   Test   123.
+
+# Example 63: Text with Tabs
+This	is	a	test.
+
+# Example 64: Text with Newlines
+This
+is
+a
+test.
+
+# Example 65: Text with Mixed Whitespace
+This   is	a	test.
+
+# Example 66: Text with Long Words
+Supercalifragilisticexpialidocious   Pneumonoultramicroscopicsilicovolcanoconiosis.
+
+# Example 67: Text with Short Words
+A   B   C   D   E.
+
+# Example 68: Text with Repeated Characters
+AAAA   BBBB   CCCC   DDDD.
+
+# Example 69: Text with Mixed Characters
+123ABC   456DEF   789GHI.
+
+# Example 70: Text with Mixed Symbols
+!@#$%^&*()_+.
+
+# Example 71: Text with Mixed Case
+This   Is   A   Test.
+
+# Example 72: Text with Mixed Languages
+Hello   Bonjour   Hola.
+
+# Example 73: Text with Mixed Numbers
+123   456   789.
+
+# Example 74: Text with Mixed Symbols
+!   @   #   $.
+
+# Example 75: Text with Mixed Case and Numbers
+This   is   a   Test   123.
+
+# Example 76: Text with Tabs
+This	is	a	test.
+
+# Example 77: Text with Newlines
+This
+is
+a
+test.
+
+# Example 78: Text with Mixed Whitespace
+This   is	a	test.
+
+# Example 79: Text with Long Words
+Supercalifragilisticexpialidocious   Pneumonoultramicroscopicsilicovolcanoconiosis.
+
+# Example 80: Text with Short Words
+A   B   C   D   E.
+
+# Example 81: Text with Repeated Characters
+AAAA   BBBB   CCCC   DDDD.
+
+# Example 82: Text with Mixed Characters
+123ABC   456DEF   789GHI.
+
+# Example 83: Text with Mixed Symbols
+!@#$%^&*()_+.
+
+# Example 84: Text with Mixed Case
+This   Is   A   Test.
+
+# Example 85: Text with Mixed Languages
+Hello   Bonjour   Hola.
+
+# Example 86: Text with Mixed Numbers
+123   456   789.
+
+# Example 87: Text with Mixed Symbols
+!   @   #   $.
+
+# Example 88: Text with Mixed Case and Numbers
+This   is   a   Test   123.
+
+# Example 89: Text with Tabs
+This	is	a	test.
+
+# Example 90: Text with Newlines
+This
+is
+a
+test.
+
+# Example 91: Text with Mixed Whitespace
+This   is	a	test.
+
+# Example 92: Text with Long Words
+Supercalifragilisticexpialidocious   Pneumonoultramicroscopicsilicovolcanoconiosis.
+
+# Example 93: Text with Short Words
+A   B   C   D   E.
+
+# Example 94: Text with Repeated Characters
+AAAA   BBBB   CCCC   DDDD.
+
+# Example 95: Text with Mixed Characters
+123ABC   456DEF   789GHI.
+
+# Example 96: Text with Mixed Symbols
+!@#$%^&*()_+.
+
+# Example 97: Text with Mixed Case
+This   Is   A   Test.
+
+# Example 98: Text with Mixed Languages
+Hello   Bonjour   Hola.
+
+# Example 99: Text with Mixed Numbers
+123   456   789.
+
+# Example 100: Text with Mixed Symbols
+!   @   #   $.

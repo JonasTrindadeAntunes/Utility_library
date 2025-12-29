@@ -1,0 +1,18 @@
+{
+    "name": "Gabriel Kovacek",
+    "address": "2436 Herman Lodge, New Christa, Utah",
+    "email": "Kole_Lindgren@hotmail.com",
+    "phone_number": "987.412.9455 x64982",
+    "job": "National Marketing Representative",
+    "company": "Murray LLC",
+    "dob": "1949-07-12",
+    "ssn": "963-62-4583",
+    "username": "Tyree.Abernathy41",
+    "password": "_bJASwM2PlCY",
+    "credit_card": {
+      "number": "5368-7824-5429-1004",
+      "expiry": "2026-01",
+      "provider": "american_express",
+      "security_code": "432"
+    }
+}
